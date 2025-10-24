@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
+
+instances:
+  - url: spideo.docs.buildwithfern.com # update this to {yourorg}.docs.buildwithfern.com
+    # custom-domain: plantstore.dev # specify your custom domain when you are ready to go live
+
+title: MGX Dev Documentation
+
+layout:
+  searchbar-placement: header
+  page-width: full
+  tabs-placement: header
+
+products:
+  - display-name: MGX Recommendation
+    path: ./products/mgx-recommendation/01-mgx-recommendation.yml
+    icon: hand-holding-heart # optional
+    slug: mgx-recommendation # optional
+    subtitle: Recommendation solution for video # optional
+
+navbar-links:
+  - type: minimal
+    text: Fork this repo
+    url: https://github.com/fern-api/docs-starter
+  - type: filled
+    text: Get a demo
+    url: https://buildwithfern.com/contact?utm_campaign=demo&utm_medium=plantstore&utm_source=navbar
+  - type: github
+    value: https://github.com/fern-api/fern
+      
+colors:
+  accentPrimary:
+    dark: "#81C784"
+    light: "#1B5E20"
+
+logo:
+  dark: docs/assets/mediagenix_icon_white.png
+  light: docs/assets/mediagenix_icon_black.png
+  height: 20
+  href: https://buildwithfern.com/?utm_campaign=demo&utm_medium=plantstore&utm_source=logo
+
+favicon: docs/assets/mediagenix_icon_black_on_white_background.jpg

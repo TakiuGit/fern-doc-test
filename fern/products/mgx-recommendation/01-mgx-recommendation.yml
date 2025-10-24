@@ -1,0 +1,31 @@
+tabs:
+  docs:
+    display-name: Documentation
+    icon: book
+  API Reference:
+    display-name: API Reference
+    icon: puzzle
+
+navigation:
+  - tab: docs
+    layout:
+      - section: Get Started
+        contents:
+          - page: Welcome
+            path: ./welcome.mdx
+          - page: Feature tour
+            path: ./feature-tour.mdx
+          - page: Integration
+            path: ./integration.mdx
+          - page: Security
+            path: ./security.mdx
+      - section: Availability
+        contents:
+          - page: DSL Overview
+            path: ./availability-filter/dsl-overview.mdx
+          - page: Comparators
+            path: ./availability-filter/comparators.mdx
+          - page: Fields
+            path: ./availability-filter/fields.mdx
+          - page: Operators
+            path: ./availability-filter/operators.mdx
