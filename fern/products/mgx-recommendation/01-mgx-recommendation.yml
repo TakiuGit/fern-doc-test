@@ -20,6 +20,7 @@ navigation:
           - page: Security
             path: ./security.mdx
       - section: Availability
+        collapsed: true
         contents:
           - page: DSL Overview
             path: ./availability-filter/dsl-overview.mdx
